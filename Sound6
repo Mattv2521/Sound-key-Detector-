@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Key Detector (Mic + Visual)</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+      text-align: center;
+    }
+    button {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      margin: 1rem;
+      cursor: pointer;
+    }
+    #result {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-top: 1.5rem;
+    }
+    #keyCircle {
+      margin-top: 2rem;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      border: 2px solid #ccc;
+      position: relative;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .noteLabel {
+      position
